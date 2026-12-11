@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=F7931E&center=true&vCenter=true&width=700&lines=We+don't+just+use+tech.+We+build+it.;Apps+%E2%80%A2+Websites+%E2%80%A2+AI+%E2%80%A2+Robots+%E2%80%A2+Chess;Code.+Build.+Compete.+Roar.+%F0%9F%90%AF" alt="We don't just use tech. We build it.">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=F7931E&center=true&vCenter=true&width=700&lines=We+don't+just+use+tech.+We+build+it.;Apps+%E2%80%A2+Websites+%E2%80%A2+AI+%E2%80%A2+Robots;Code.+Build.+Compete.+Roar.+%F0%9F%90%AF" alt="We don't just use tech. We build it.">
 </p>
 
 <p align="center">
@@ -39,14 +39,13 @@ Tigers in **grades 4–8** learn computer science every week, our **1st and 2nd 
 | 🌐 | **Web Design** | Hand-coded websites in HTML & CSS, built from a blank file |
 | 📱 | **App Building** | Our own apps, designed and shipped on Base44 |
 | 🧠 | **Machine Learning** | Training our own AI models with Code.org |
-| 🦾 | **VEX IQ Robotics** | Two competition teams, a robot named **Flop**, a second bot in the workshop, and an engineering notebook that never sleeps |
-| ♟️ | **Chess** | A school-only chess site our students play on every day, with its own leaderboard |
+| 🦾 | **VEX IQ Robotics** | Two competition teams, two robots built (including **Flop**), and an engineering notebook that never sleeps |
 | 🧩 | **Project-Based Learning** | Real problems, real projects, real demos |
 
 ### 🧰 Our Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,supabase,cloudflare&theme=dark" alt="HTML, CSS, JavaScript, Git, GitHub, Supabase, Cloudflare">
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github&theme=dark" alt="HTML, CSS, JavaScript, Git, GitHub">
 </p>
 
 <p align="center">
@@ -81,24 +80,9 @@ flowchart LR
 | | Stat |
 |---|---|
 | 🦾 VEX IQ teams | **2** |
-| 🤖 Robots built | **1** (and #2 on the way) |
+| 🤖 Robots built | **2** |
 | 🔧 After-school robotics regulars | **18** |
-| ♟️ School chess site | **Live** since Dec 7, 2026 |
 | 🥇 Trophies | `▓▓▓░░░░░░░` loading… |
-
----
-
-## 📂 Find Your Way Around
-
-Every repo name starts with its track, so you always know what you're looking at.
-
-| Starts with | What's inside | Example |
-|---|---|---|
-| `web-` | Websites | `web-tiger-fan-page` |
-| `app-` | Apps | `app-homework-helper` |
-| `ai-` | Machine learning projects | `ai-recycling-sorter` |
-| `robotics-` | VEX IQ code & notebooks | `robotics-flop-auton` |
-| `class-` | Starter code & class assignments | `class-6-html-basics` |
 
 ---
 
