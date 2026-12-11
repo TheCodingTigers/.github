@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="The Coding Tigers — IMSA West, Indianapolis">
+  <title>The Coding Tigers — IMSA West, Indianapolis</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081638"/>
+      <stop offset="0.55" stop-color="#0F2C6B"/>
+      <stop offset="1" stop-color="#1E4FA3"/>
+    </linearGradient>
+    <linearGradient id="fire" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFB347"/>
+      <stop offset="0.5" stop-color="#F7931E"/>
+      <stop offset="1" stop-color="#E8641B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#3B74D6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#3B74D6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="320" rx="28"/></clipPath>
+
+    <!-- one tiger stripe set, drawn from the left edge; mirrored for the right -->
+    <g id="stripes">
+      <path d="M0,18 C70,24 150,44 222,84 C160,66 84,58 0,60 Z"/>
+      <path d="M0,92 C58,96 112,110 160,134 C112,124 58,122 0,128 Z"/>
+      <path d="M0,160 C84,164 172,186 256,230 C180,206 96,198 0,204 Z"/>
+      <path d="M0,238 C52,240 100,250 138,268 C96,262 48,262 0,272 Z"/>
+      <path d="M0,296 C44,294 88,300 124,316 L120,320 L0,320 Z"/>
+    </g>
+
+    <!-- generic paw print -->
+    <g id="paw">
+      <ellipse cx="0" cy="8" rx="11" ry="9"/>
+      <ellipse cx="-12" cy="-6" rx="4.5" ry="6"/>
+      <ellipse cx="-4" cy="-13" rx="4.5" ry="6"/>
+      <ellipse cx="5" cy="-13" rx="4.5" ry="6"/>
+      <ellipse cx="13" cy="-6" rx="4.5" ry="6"/>
+    </g>
+
+    <style>
+      .title { font-family: 'Segoe UI', 'Helvetica Neue', Roboto, Arial, sans-serif; font-weight: 900; font-size: 74px; }
+      .mono  { font-family: 'Fira Code', Consolas, Menlo, 'DejaVu Sans Mono', 'Courier New', monospace; }
+      .stripe-l { animation: breatheL 6s ease-in-out infinite alternate; transform-origin: 0 160px; }
+      .stripe-r { animation: breatheR 6s ease-in-out infinite alternate; transform-origin: 0 160px; }
+      @keyframes breatheL { from { transform: scaleX(1); } to { transform: scaleX(1.08); } }
+      @keyframes breatheR { from { transform: translateX(1200px) scaleX(-1); } to { transform: translateX(1200px) scaleX(-1.08); } }
+      .float1 { animation: float 5s ease-in-out infinite; }
+      .float2 { animation: float 6.5s ease-in-out -2s infinite; }
+      .float3 { animation: float 5.8s ease-in-out -4s infinite; }
+      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+      .p1 { animation: pawstep 4s ease-in-out infinite; }
+      .p2 { animation: pawstep 4s ease-in-out 0.5s infinite; }
+      .p3 { animation: pawstep 4s ease-in-out 1s infinite; }
+      .p4 { animation: pawstep 4s ease-in-out 1.5s infinite; }
+      @keyframes pawstep { 0%,100% { opacity: 0.12; } 30%,60% { opacity: 0.85; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <ellipse cx="600" cy="150" rx="520" ry="190" fill="url(#glow)"/>
+
+    <!-- tiger stripes -->
+    <g fill="url(#fire)" opacity="0.92">
+      <use href="#stripes" class="stripe-l"/>
+      <use href="#stripes" class="stripe-r" transform="translate(1200,0) scale(-1,1)"/>
+    </g>
+
+    <!-- floating code glyphs -->
+    <g class="mono" font-size="30" font-weight="700" fill="#FFFFFF" fill-opacity="0.14">
+      <text x="300" y="74" class="float1">{ }</text>
+      <text x="842" y="70" class="float2">&lt;/&gt;</text>
+    </g>
+
+    <!-- tag line -->
+    <text x="600" y="78" text-anchor="middle" class="mono" font-size="22" font-weight="700" fill="#F7931E" letter-spacing="2">&lt;IMSA West /&gt;</text>
+
+    <!-- title -->
+    <text x="600" y="164" text-anchor="middle" class="title" textLength="800" lengthAdjust="spacingAndGlyphs" fill="#FFFFFF">THE CODING <tspan fill="url(#fire)">TIGERS</tspan></text>
+
+    <!-- terminal line with blinking cursor -->
+    <text x="600" y="222" text-anchor="middle" class="mono" font-size="24" font-weight="600" fill="#CFE0FF"><tspan fill="#F7931E">&gt;</tspan> git commit -m "roar"<tspan fill="#F7931E">_<animate attributeName="fill-opacity" values="1;0;1" dur="1.1s" calcMode="discrete" repeatCount="indefinite"/></tspan></text>
+
+    <!-- footer line -->
+    <text x="600" y="272" text-anchor="middle" class="mono" font-size="17" fill="#FFFFFF" fill-opacity="0.72" letter-spacing="1">Indianapolis, IN  ·  Apps  ·  Web  ·  AI  ·  Robotics  ·  Chess</text>
+
+    <!-- paw trail -->
+    <g fill="#F7931E">
+      <use href="#paw" class="p1" transform="translate(548,300) rotate(90) scale(0.5)"/>
+      <use href="#paw" class="p2" transform="translate(578,308) rotate(90) scale(0.5)"/>
+      <use href="#paw" class="p3" transform="translate(608,300) rotate(90) scale(0.5)"/>
+      <use href="#paw" class="p4" transform="translate(638,308) rotate(90) scale(0.5)"/>
+    </g>
+  </g>
+</svg>
